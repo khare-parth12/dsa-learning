@@ -1,5 +1,5 @@
 // Leetcode 735
-import Stack.*;
+import stack.*;
 
 class AsteroidCollision {
     public int[] asteroidCollision(int[] asteroids) {
